@@ -1,251 +1,428 @@
 <!doctype html>
-<html lang="fr" class="no-js">
+<html lang="fr">
 <head>
-  <meta charset=\"utf-8\">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AURECA — Conseil, Modernisation Systèmes & Réseaux, Cloud, Automatisation</title>
-  <meta name="description" content="AURECA accompagne les DSI et PME à moderniser l'existant, automatiser l'exploitation et sécuriser les environnements hybrides — audit, projets, run fiable.">
-  <meta name="theme-color" content="#111827">
-  <meta property="og:title" content="AURECA — Moderniser. Automatiser. Opérer.">
-  <meta property="og:description" content="Conseil & projets en systèmes, réseaux, cloud et automatisation. Renouveler l’existant. Accélérer la suite.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AURECA — DSI à temps partagé, agents IA &amp; automatisation pour PME</title>
+  <meta name="description" content="AURECA aide les PME à moderniser, sécuriser et automatiser leur informatique : DSI à temps partagé, agents IA, audit, cloud et cybersécurité. 18 ans d'expérience IT.">
+  <link rel="canonical" href="https://www.aureca.fr/">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="AURECA — DSI à temps partagé, agents IA &amp; automatisation">
+  <meta property="og:description" content="Moderniser, sécuriser et automatiser votre SI, sans embaucher un DSI à plein temps.">
   <meta property="og:url" content="https://www.aureca.fr/">
-  <meta property="og:image" content="https://www.aureca.fr/og-image.png">
+  <meta name="theme-color" content="#0b1020">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"AURECA","url":"https://www.aureca.fr/","description":"DSI à temps partagé, agents IA, automatisation, audit, cloud et cybersécurité pour PME.","email":"contact@aureca.fr","telephone":"+33 7 43 66 82 66","logo":"https://www.aureca.fr/logo.svg","address":{"@type":"PostalAddress","streetAddress":"79 Bis rue Victor Hugo","postalCode":"76320","addressLocality":"Caudebec-lès-Elbeuf","addressCountry":"FR"},"areaServed":"FR"}
+  </script>
   <style>
-    :root{ --bg:#0b1020; --bg-2:#0f1630; --fg:#e8eef6; --muted:#a9b5c7; --brand:#36D1A8; --brand-2:#6EE7D3; --card:#11162d; --line:rgba(255,255,255,.08); --shadow:0 24px 60px rgba(0,0,0,.35); --radius:20px; }
-    @media (prefers-color-scheme: light){ :root{--bg:#ffffff;--bg-2:#f5f7fb;--fg:#0b1020;--muted:#4a5568;--card:#ffffff;--line:rgba(0,0,0,.08);--shadow:0 18px 50px rgba(17,24,39,.08)} }
+    :root{
+      --bg:#0b1020; --bg-2:#0e1430; --fg:#eef2f8; --muted:#a3afc2; --brand:#36D1A8; --brand-2:#6EE7D3;
+      --card:rgba(255,255,255,.035); --card-2:rgba(255,255,255,.06); --line:rgba(255,255,255,.09);
+      --shadow:0 24px 60px rgba(0,0,0,.35); --radius:18px;
+    }
     *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 70% -10%, #1b255a 0%, transparent 60%), linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,"Helvetica Neue",Arial;line-height:1.7}
+    html{scroll-behavior:smooth;scroll-padding-top:80px}
+    body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,"Helvetica Neue",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+    body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 500px at 85% -5%,rgba(54,209,168,.14),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(60,80,200,.16),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg-2))}
     a{color:var(--brand);text-decoration:none}
     a:hover{text-decoration:underline}
-    .container{max-width:1240px;margin:0 auto;padding:0 28px}
-    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(11,16,32,.9), rgba(11,16,32,.6));backdrop-filter:saturate(1.15) blur(10px);border-bottom:1px solid var(--line)}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-    .logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px}
-    .logo-badge{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#001b12;font-weight:900;box-shadow:var(--shadow)}
-    .logo-word{font-size:1.1rem}
-    .nav-links{display:flex;gap:26px}
-    .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));color:var(--fg);font-weight:600}
-    .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+    img,svg{max-width:100%}
+    .container{max-width:1160px;margin:0 auto;padding:0 24px}
+    .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:100;background:var(--brand);color:#04251c;padding:8px 12px;border-radius:8px}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.78);backdrop-filter:saturate(1.2) blur(12px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;color:var(--fg)}
+    .logo:hover{text-decoration:none}
+    .logo img{width:34px;height:34px}
+    .nav-links{display:flex;align-items:center;gap:24px}
+    .nav-links a{color:var(--muted);font-weight:500;font-size:.95rem}
+    .nav-links a:hover{color:var(--fg);text-decoration:none}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:8px 12px;font:inherit;cursor:pointer}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-weight:600;font-size:.98rem;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s,background .15s}
+    .btn:hover{text-decoration:none;transform:translateY(-1px);background:var(--card-2)}
     .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04251c;border:none}
-    .hero{padding:120px 0 70px}
-    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-    .eyebrow{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--muted)}
-    h1{font-size:clamp(2.4rem,3.8vw,3.4rem);line-height:1.15;margin:20px 0 14px;letter-spacing:.2px}
-    .lead{font-size:1.2rem;color:var(--muted);max-width:68ch}
-    .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
-    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start}
-    .hero-card strong{display:block;margin-bottom:2px}
-    .kpis{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:16px;margin-top:28px}
-    section{padding:80px 0;border-top:1px solid var(--line)}
-    h2{font-size:clamp(1.8rem,2.6vw,2.3rem);margin:0 0 14px}
+    .btn-primary:hover{background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 10px 30px rgba(54,209,168,.3)}
+    .nav-links .btn-primary{color:#04251c;padding:9px 16px}
+
+    /* Typo */
+    h1,h2,h3{line-height:1.2;letter-spacing:-.01em}
+    h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:18px 0 18px}
+    h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0 0 12px}
+    h3{font-size:1.15rem;margin:0 0 8px}
+    .grad{background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--muted);background:var(--card)}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(54,209,168,.18)}
+    .lead{font-size:1.18rem;color:var(--muted);max-width:60ch;margin:0}
     .muted{color:var(--muted)}
-    .grid{display:grid;gap:24px}
-    .cards{grid-template-columns:repeat(2,1fr)}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-    .card p{max-width:70ch}
-    .list{margin:0;padding-left:18px}
-    .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-    .step{position:relative;padding:22px;border:1px dashed var(--line);border-radius:var(--radius);background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01))}
-    .step .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:999px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#07261c;font-weight:800;margin-bottom:8px}
-    .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+    .kicker{color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:10px}
+    .section-head{max-width:720px;margin-bottom:40px}
+
+    section{padding:96px 0}
+    .hero{padding:96px 0 72px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .proof{display:flex;flex-wrap:wrap;gap:32px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+    .proof strong{display:block;font-size:1.8rem;line-height:1.1}
+    .proof span{color:var(--muted);font-size:.9rem}
+
+    .hero-panel{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+    .hero-panel h3{display:flex;align-items:center;gap:10px}
+    .flow{display:grid;gap:10px;margin-top:16px}
+    .flow div{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);font-size:.95rem}
+    .flow b{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(54,209,168,.15);color:var(--brand);font-size:.85rem}
+    .tag{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(54,209,168,.14);color:var(--brand);font-size:.78rem;font-weight:700}
+
+    .grid{display:grid;gap:20px}
+    .g3{grid-template-columns:repeat(3,1fr)}
+    .g2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .2s,transform .2s}
+    .card:hover{border-color:rgba(54,209,168,.35)}
+    .card p{margin:0;color:var(--muted)}
+    .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(54,209,168,.12);margin-bottom:16px;font-size:1.3rem}
+    .offer{display:flex;flex-direction:column}
+    .offer ul{margin:14px 0 20px;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+    .offer li{padding:5px 0 5px 22px;position:relative}
+    .offer li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
+    .offer .btn{margin-top:auto;align-self:flex-start}
+    .featured{background:linear-gradient(180deg,rgba(54,209,168,.10),rgba(54,209,168,.02));border-color:rgba(54,209,168,.35)}
+
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+    .chip{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.95rem}
+    .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;color:var(--muted);font-size:.9rem;align-items:center}
+    .tools span{padding:4px 10px;border-radius:8px;background:rgba(255,255,255,.05)}
+
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+    .step{padding:24px;border-radius:var(--radius);border:1px solid var(--line);background:var(--card)}
+    .step::before{counter-increment:s;content:"0" counter(s);display:block;font-weight:800;font-size:1.6rem;margin-bottom:8px;color:var(--brand)}
+    .step p{margin:0;color:var(--muted);font-size:.95rem}
+
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+    .portrait{aspect-ratio:4/5;border-radius:22px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(54,209,168,.18),rgba(60,80,200,.18));display:grid;place-items:center;font-size:5rem;font-weight:900;color:rgba(255,255,255,.25)}
+
+    .cta-band{border-radius:24px;padding:44px;background:linear-gradient(135deg,rgba(54,209,168,.18),rgba(60,80,200,.18));border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+    .cta-band h2{margin:0}
+
+    .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
     form{display:grid;gap:14px}
-    input,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:var(--fg)}
-    label{font-weight:600}
-    footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted)}
-    .tiny{font-size:.95rem}
-    @media (max-width:980px){ .hero-grid{grid-template-columns:1fr} .kpis{grid-template-columns:1fr 1fr} .cards{grid-template-columns:1fr} .timeline{grid-template-columns:1fr 1fr} .contact{grid-template-columns:1fr} .nav-links{display:none} .menu-btn{display:inline-flex} .hero{padding-top:84px} }
-    @media (min-width:981px){.menu-btn{display:none}}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{font-weight:600;font-size:.9rem;display:block;margin-bottom:6px}
+    input,textarea,select{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--fg);font:inherit}
+    select option{background:var(--bg)}
+    input:focus,textarea:focus,select:focus{outline:2px solid var(--brand);outline-offset:1px}
+    .consent{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:var(--muted)}
+    .consent input{width:auto;margin-top:4px}
+    .hp{position:absolute;left:-9999px}
+    #form-status{min-height:1.4em;font-weight:600}
+    .contact-list{display:grid;gap:14px;margin-top:24px}
+    .contact-list a{color:var(--fg);font-weight:600}
+
+    footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+    .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    details summary{cursor:pointer;color:var(--fg)}
+
+    @media (max-width:980px){
+      .hero-grid,.about,.contact{grid-template-columns:1fr}
+      .g3{grid-template-columns:1fr}
+      .g2{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr 1fr}
+      .menu-btn{display:inline-flex}
+      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;background:rgba(11,16,32,.97);border-bottom:1px solid var(--line)}
+      .nav-links.open{display:flex}
+      .nav-links a{padding:12px 0}
+      .nav-links .btn-primary{margin-top:8px}
+      .portrait{max-width:320px}
+      section{padding:72px 0}
+      .hero{padding:64px 0 48px}
+    }
+    @media (max-width:560px){
+      .steps,.row{grid-template-columns:1fr}
+      .cta-band{padding:28px}
+      .proof{gap:22px}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   </style>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='1' y2='0'%3E%3Cstop stop-color='%2336D1A8'/%3E%3Cstop offset='1' stop-color='%236EE7D3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect rx='12' ry='12' width='48' height='48' fill='url(%23g)'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Inter,Arial' font-size='22' font-weight='900' fill='%2304251c'%3EA%3C/text%3E%3C/svg%3E">
-  <script>document.documentElement.classList.remove('no-js');function copy(t){navigator.clipboard?.writeText(t);const e=document.getElementById('copy-toast');e&&(e.hidden=false,setTimeout(()=>e.hidden=true,1800))}function toggleMenu(){const l=document.querySelector('.nav-links');l&&(l.style.display='flex'===l.style.display?'none':'flex')}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AURECA","url":"https://www.aureca.fr/","description":"Conseil & projets en systèmes, réseaux, cloud et automatisation.","email":"contact@aureca.fr","telephone":"+33 7 43 66 82 66","sameAs":[],"logo":"https://www.aureca.fr/logo.svg"}</script>
 </head>
 <body>
+  <a class="skip" href="#main">Aller au contenu</a>
   <header>
     <div class="container nav">
-      <a class="logo" href="#"><span class="logo-badge" aria-hidden="true">A</span><span class="logo-word">AURECA</span></a>
-      <nav>
-        <button class="btn menu-btn" onclick="toggleMenu()" aria-label="Ouvrir le menu">Menu</button>
-        <div class="nav-links">
-          <a href="#apropos">À propos</a>
-          <a href="#dsi">DSI indépendant</a>
-          <a href="#services">Services</a>
-          <a href="#methode">Méthode</a>
-          <a href="#contact">Contact</a>
-          <a class="btn" href="#mentions">Mentions légales</a>
-        </div>
+      <a class="logo" href="#top" aria-label="AURECA, accueil"><img src="logo.svg" alt="" width="34" height="34">AURECA</a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#offres">Offres</a>
+        <a href="#agents">Agents IA</a>
+        <a href="#methode">Méthode</a>
+        <a href="#apropos">À propos</a>
+        <a class="btn btn-primary" href="#contact">Parlons de votre projet</a>
       </nav>
     </div>
   </header>
-  <main>
-    <section class="hero">
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Conseil · Systèmes & Réseaux · Cloud · Automatisation · Sécurité</span>
-          <h1>Conseil - Modernisation - Cloud - Automatisation</h1>
-          <p class="lead">moderniser et automatiser vos systèmes</p>
+          <span class="eyebrow"><span class="dot"></span>DSI indépendant · Agents IA · Automatisation</span>
+          <h1>Une informatique <span class="grad">qui travaille pour vous</span>, pas l'inverse.</h1>
+          <p class="lead">J'aide les PME à moderniser, sécuriser et automatiser leur système d'information, avec l'expérience d'un DSI et la puissance des agents IA, sans recruter à plein temps.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="mailto:contact@aureca.fr?subject=Demande%20d'audit%20AURECA">Demander un audit</a>
-            <a class="btn" href="tel:+33743668266">Appeler le +33 7 43 66 82 66</a>
+            <a class="btn btn-primary" href="#contact">Réserver un échange gratuit</a>
+            <button class="btn" type="button" id="open-assistant">💬 Poser une question à l'assistant IA</button>
           </div>
-          <div><strong>Modernisation mesurable</strong><span class="muted">Perf, coûts, sécurité : on mesure avant/après.</span></div></div>
-            <div class="hero-card" aria-label="Bénéfice 2"><div class="logo-badge" style="width:30px;height:30px">⚙</div><div><strong>Automatisation fiable</strong><span class="muted">IaC, CI/CD, observabilité, remédiations.</span></div></div>
-            <div class="hero-card" aria-label="Bénéfice 3"><div class="logo-badge" style="width:30px;height:30px">🔒</div><div><strong>Sécurité by‑default</strong><span class="muted">Identités, endpoints, surface d’attaque réduite.</span></div></div>
-          </div>
-        </div>
-        <div>
-          <div class="card" style="box-shadow:var(--shadow)">
-            <h3 style="margin-top:0">Offres clé en main</h3>
-            <ul class="list">
-              <li><strong>Audit Express (10–15 j)</strong> — état des lieux, risques & quick‑wins, roadmap priorisée.</li>
-              <li><strong>Cloud Landing</strong> — landing zone sécurisée, pipelines IaC, gouvernance.</li>
-              <li><strong>AutomateOps</strong> — patching, déploiements, alerting & remédiations automatisés.</li>
-              <li><strong>SecBaseline</strong> — hygiène M365/Endpoint, durcissement, conformité de base.</li>
-            </ul>
-            <p class="muted tiny">Besoin d’un devis ? <a href="mailto:contact@aureca.fr">contact@aureca.fr</a></p>
+          <div class="proof">
+            <div><strong>18 ans</strong><span>d'expérience IT</span></div>
+            <div><strong>8 ans</strong><span>comme DSI</span></div>
+            <div><strong>24 h</strong><span>délai de réponse</span></div>
           </div>
         </div>
+        <aside class="hero-panel" aria-label="Exemple d'automatisation">
+          <span class="tag">Exemple concret</span>
+          <h3 style="margin-top:12px">Un nouvel arrivant, zéro ressaisie</h3>
+          <div class="flow">
+            <div><b>1</b>Le RH saisit l'embauche dans le SIRH</div>
+            <div><b>2</b>Comptes, licences et matériel créés automatiquement</div>
+            <div><b>3</b>Le manager valide en un clic</div>
+            <div><b>4</b>Au départ : accès révoqués, matériel récupéré</div>
+          </div>
+          <p class="muted" style="margin:16px 0 0;font-size:.9rem">Outil d'onboarding / offboarding réellement mis en place en entreprise.</p>
+        </aside>
       </div>
     </section>
-    <section id="services">
+
+    <!-- PROBLÈMES -->
+    <section id="constat">
       <div class="container">
-        <h2>Services</h2>
-        <p class="muted">Du <strong>conseil</strong> à la <strong>mise en œuvre</strong> puis au <strong>run</strong>, en focalisant la valeur : fiabilité, sécurité, vitesse de livraison.</p>
-        <div class="grid cards">
-          <article class="card"><h3>Conseil & Audit</h3><p>Audit de maturité, cartographie risques/coûts, architecture cible, feuille de route <em>pragmatique</em>.</p></article>
-          <article class="card"><h3>Projets</h3><p>AD/AAD, réseaux, M365, migration cloud, data/IA : delivery outillé, délais tenus.</p></article>
-          <article class="card"><h3>Automatisation & Fiabilité</h3><p>IaC (Terraform/Bicep), CI/CD, observabilité, SRE : moins d’incidents, MTTR réduit.</p></article>
-          <article class="card"><h3>Cyber par défaut</h3><p>Durcissement, gestion des identités & accès, endpoint security, posture cloud.</p></article>
+        <div class="section-head">
+          <div class="kicker">Vous vous reconnaissez ?</div>
+          <h2>L'informatique freine votre activité au lieu de l'accélérer</h2>
+        </div>
+        <div class="grid g3">
+          <article class="card"><div class="icon">⏱️</div><h3>Trop de tâches manuelles</h3><p>Tableurs, ressaisies, relances par email : vos équipes perdent des heures chaque semaine.</p></article>
+          <article class="card"><div class="icon">🛡️</div><h3>Une sécurité incertaine</h3><p>Accès jamais révoqués, postes non mis à jour, failles inconnues : le risque grandit sans bruit.</p></article>
+          <article class="card"><div class="icon">🧭</div><h3>Personne pour piloter</h3><p>Prestataires, licences, budget, projets : sans DSI, les décisions se prennent au coup par coup.</p></article>
         </div>
       </div>
     </section>
 
-    <section id="dsi">
+    <!-- OFFRES -->
+    <section id="offres">
       <div class="container">
-        <h2>DSI indépendant (à temps partagé)</h2>
-        <p class="muted">Un pilotage de DSI <strong>expérimenté</strong>, à la carte : gouvernance SI, feuille de route, budget &amp; FinOps, sécurité by‑default, pilotage des projets et fournisseurs — sans embaucher à plein temps.</p>
-        <div class="grid cards">
-          <article class="card">
-            <h3>Ce que nous prenons en charge</h3>
-            <ul class="list">
-              <li>Gouvernance SI &amp; <strong>feuille de route</strong></li>
-              <li><strong>Budget &amp; FinOps</strong> (coûts cloud, licences)</li>
-              <li><strong>Cyber</strong> &amp; conformité (baseline, risques)</li>
-              <li>Pilotage des <strong>projets</strong> &amp; <strong>fournisseurs</strong></li>
-              <li>Architecture cible &amp; standards d’exploitation</li>
+        <div class="section-head">
+          <div class="kicker">Offres</div>
+          <h2>Trois façons de travailler ensemble</h2>
+          <p class="muted">Du diagnostic à la mise en œuvre, avec des résultats mesurables.</p>
+        </div>
+        <div class="grid g3">
+          <article class="card offer featured">
+            <div class="icon">🤖</div>
+            <span class="tag" style="align-self:flex-start;margin-bottom:10px">Nouveau</span>
+            <h3>Agents IA &amp; automatisation</h3>
+            <p>Un besoin, une solution automatisée : je conçois des outils et des agents IA qui prennent en charge vos tâches répétitives.</p>
+            <ul>
+              <li>Agents IA (support, prospection, documents)</li>
+              <li>Automatisation de process métier</li>
+              <li>Outils sur mesure (stock, tickets, équipes)</li>
             </ul>
+            <a class="btn btn-primary" href="#contact" data-besoin="Agents IA & automatisation">Automatiser un process</a>
           </article>
-          <article class="card">
-            <h3>Livrables</h3>
-            <ul class="list">
-              <li>Backlog priorisé &amp; <strong>roadmap trimestrielle</strong></li>
-              <li><strong>Tableau de bord</strong> : incidents, risques, coûts</li>
-              <li><strong>Comité mensuel</strong> avec la direction</li>
-              <li>Modèle d’architecture &amp; normes d’exploitation</li>
+          <article class="card offer">
+            <div class="icon">🧭</div>
+            <h3>DSI à temps partagé</h3>
+            <p>Un DSI expérimenté, une demi-journée à deux jours par semaine, pour piloter votre SI comme un grand groupe.</p>
+            <ul>
+              <li>Gouvernance, feuille de route, budget</li>
+              <li>Pilotage des prestataires et projets</li>
+              <li>Comité mensuel avec la direction</li>
             </ul>
+            <a class="btn" href="#contact" data-besoin="DSI à temps partagé">Demander un entretien</a>
+          </article>
+          <article class="card offer">
+            <div class="icon">🔍</div>
+            <h3>Audit, cloud &amp; sécurité</h3>
+            <p>Un état des lieux clair de votre SI et un plan d'action priorisé, puis la mise en œuvre si vous le souhaitez.</p>
+            <ul>
+              <li>Audit Express et matrice de vulnérabilités</li>
+              <li>Sécurisation Microsoft 365 et postes</li>
+              <li>Migration et socle cloud</li>
+            </ul>
+            <a class="btn" href="#contact" data-besoin="Audit, cloud & sécurité">Demander un audit</a>
           </article>
         </div>
-        <div class="grid" style="margin-top:16px">
-          <div class="card">
-            <h3>Forfaits</h3>
-            <ul class="list">
-              <li><strong>Starter</strong> — <em>0,5 j/sem</em> : gouvernance essentielle &amp; roadmap</li>
-              <li><strong>Core</strong> — <em>1 j/sem</em> : comités, fournisseurs, sécurité</li>
-              <li><strong>Scale</strong> — <em>2 j/sem</em> : run &amp; projets clés</li>
-            </ul>
-            <p class="tiny muted">Engagement 3 mois, sans exclusivité, transparence des achats.</p>
-            <a class="btn btn-primary" href="mailto:contact@aureca.fr?subject=Entretien%20DSI%20ind%C3%A9pendant">Demander un entretien</a>
+      </div>
+    </section>
+
+    <!-- AGENTS IA / RÉALISATIONS -->
+    <section id="agents">
+      <div class="container">
+        <div class="grid g2" style="align-items:center;gap:48px">
+          <div>
+            <div class="kicker">Déjà réalisé</div>
+            <h2>Des automatisations qui tournent en production</h2>
+            <p class="muted">Ce sont des outils que j'ai conçus et mis en place en entreprise. Chaque projet part d'un besoin réel, pas d'une technologie à la mode.</p>
+            <div class="tools"><span>Airtable</span><span>Make</span><span>Lovable</span><span>Claude</span><span>Microsoft 365</span></div>
+          </div>
+          <div class="chips" aria-label="Réalisations">
+            <span class="chip">👥 Gestion d'équipe</span>
+            <span class="chip">🔐 Recherche de vulnérabilités</span>
+            <span class="chip">📊 Matrice de vulnérabilités</span>
+            <span class="chip">📦 Gestion de stock</span>
+            <span class="chip">🎫 Outil de ticketing</span>
+            <span class="chip">🚪 Onboarding / offboarding couplé au SIRH</span>
+            <span class="chip">💬 Assistant IA sur ce site</span>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- MÉTHODE -->
     <section id="methode">
       <div class="container">
-        <h2>Méthode</h2>
-        <div class="timeline">
-          <div class="step"><div class="n">1</div><strong>Diagnostic</strong><br><span class="muted">Données, risques, opportunités, objectifs business.</span></div>
-          <div class="step"><div class="n">2</div><strong>Design</strong><br><span class="muted">Architecture cible, priorités, ROI & plan d’actions.</span></div>
-          <div class="step"><div class="n">3</div><strong>Delivery</strong><br><span class="muted">Migrations outillées, automatisations, sécurité intégrée.</span></div>
-          <div class="step"><div class="n">4</div><strong>Run augmenté</strong><br><span class="muted">Observabilité, remédiations, amélioration continue.</span></div>
+        <div class="section-head">
+          <div class="kicker">Méthode</div>
+          <h2>Simple, mesurable, sans engagement long</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Échange</h3><p>30 minutes pour comprendre votre besoin. Gratuit et sans engagement.</p></div>
+          <div class="step"><h3>Diagnostic</h3><p>État des lieux, risques et gains possibles, chiffrés.</p></div>
+          <div class="step"><h3>Mise en œuvre</h3><p>Automatisations, sécurisation, migrations : livrées par étapes.</p></div>
+          <div class="step"><h3>Suivi</h3><p>Mesure des résultats et amélioration continue.</p></div>
         </div>
       </div>
     </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos">
+      <div class="container about">
+        <div class="portrait" aria-hidden="true">TM</div>
+        <div>
+          <div class="kicker">À propos</div>
+          <h2>Thomas Midrier, fondateur d'AURECA</h2>
+          <p class="muted">Ingénieur systèmes et réseaux pendant 10 ans, puis DSI pendant 8 ans en startup, en PME et dans une entreprise adossée à un grand groupe. J'ai créé AURECA pour apporter aux PME ce qui fait la différence dans les grandes structures : une vraie gouvernance IT, une sécurité solide et des automatisations qui libèrent du temps.</p>
+          <div class="grid g2" style="margin-top:24px">
+            <div class="card"><h3>Pragmatique</h3><p>Des décisions guidées par les mesures, pas par les modes.</p></div>
+            <div class="card"><h3>Transparent</h3><p>Achats au nom du client, aucune exclusivité fournisseur.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
     <section id="contact">
       <div class="container contact">
         <div>
-          <h2>Contact</h2>
-          <p class="muted">Un projet, une question ? Réponse sous 24 h ouvrées.</p>
-          <div class="card" style="display:grid;gap:10px">
-            <div><strong>Email</strong><br><a href="mailto:contact@aureca.fr">contact@aureca.fr</a><button class="btn" style="margin-left:8px" onclick="copy('contact@aureca.fr')">Copier</button></div>
-            <div><strong>Téléphone</strong><br><a href="tel:+33743668266">+33 7 43 66 82 66</a><button class="btn" style="margin-left:8px" onclick="copy('+33743668266')">Copier</button></div>
-            <div id="copy-toast" hidden class="muted tiny">Copié ✅</div>
+          <div class="kicker">Contact</div>
+          <h2>Parlons de votre projet</h2>
+          <p class="muted">Décrivez votre besoin en quelques lignes. Je vous réponds sous 24 h ouvrées pour caler un premier échange gratuit.</p>
+          <div class="contact-list">
+            <div>📧 <a href="mailto:contact@aureca.fr">contact@aureca.fr</a></div>
+            <div>📞 <a href="tel:+33743668266">+33 7 43 66 82 66</a></div>
+            <div class="muted">💻 Interventions 100 % à distance, partout en France</div>
           </div>
         </div>
-        <div>
-          <form action="mailto:contact@aureca.fr" method="post" enctype="text/plain">
-            <label for="f-nom">Nom</label>
-            <input id="f-nom" name="Nom" placeholder="Prénom Nom" required>
-            <label for="f-mail">Email</label>
-            <input id="f-mail" name="Email" type="email" placeholder="vous@domaine.com" required>
-            <label for="f-msg">Message</label>
-            <textarea id="f-msg" name="Message" rows="5" placeholder="Parlez‑nous de vos objectifs…" required></textarea>
-            <button class="btn btn-primary" type="submit">Envoyer</button>
-            <p class="tiny muted">En envoyant, vous acceptez d’être contacté par AURECA. Aucune donnée n’est transmise à des tiers.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <section id="apropos">
-      <div class="container">
-        <h2>À propos</h2>
-        <p class="muted">Ingénieur système et réseaux pendant 10 ans, puis DSI depuis <strong>8 ans</strong> dans des contextes variés : <strong>startup</strong>, <strong>PME</strong> et <strong>entreprise adossée à un grand groupe</strong>. J’aide désormais les organisations à <strong>moderniser</strong> leurs socles, <strong>automatiser</strong> l’exploitation et <strong>sécuriser</strong> leurs environnements hybrides.</p>
-        <div class="grid cards">
-          <article class="card">
-            <h3>Expérience en bref</h3>
-            <ul class="list">
-              <li>Direction & gouvernance SI (comités, feuille de route, budget).</li>
-              <li>Projets <strong>systèmes, réseaux, M365</strong>, <strong>cloud</strong> (migrations, LZ, gouvernance).</li>
-              <li>Automatisation (<strong>IaC, CI/CD</strong>), observabilité & fiabilité (SRE).</li>
-              <li>Hygiène <strong>sécurité</strong> : identités, endpoints, surface d’attaque.</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Ce que j’apporte</h3>
-            <ul class="list">
-              <li><strong>Pragmatisme</strong> : décisions guidées par les mesures.</li>
-              <li><strong>Time‑to‑value</strong> court : audit → actions → résultats.</li>
-              <li><strong>Transparence</strong> : achats au nom du client, pas d’exclusivité.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="mentions">
-      <div class="container">
-        <h2>Mentions légales</h2>
-        <div class="card">
-          <p class="tiny muted">
-            Éditeur : <strong>AURECA</strong> — Micro‑entreprise.<br>
-            Siège social : 79 Bis rue Victor Hugo, 76320 Caudebec‑lès‑Elbeuf — Email : <a href="mailto:contact@aureca.fr">contact@aureca.fr</a> — Tél. : <a href="tel:+33743668266">+33 7 43 66 82 66</a>.<br>
-            Directeur de la publication : Thomas MIDRIER (Entrepreneur individuel – AURECA). Hébergeur : GitHub Pages.<br>
-            © <span id="year"></span> AURECA. Tous droits réservés.
-          </p>
-        </div>
+        <form id="contact-form" class="card" novalidate>
+          <div class="row">
+            <div><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+            <div><label for="f-entreprise">Entreprise</label><input id="f-entreprise" name="entreprise" autocomplete="organization" required></div>
+          </div>
+          <div class="row">
+            <div><label for="f-email">Email professionnel</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            <div><label for="f-tel">Téléphone <span class="muted">(facultatif)</span></label><input id="f-tel" name="telephone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div>
+            <label for="f-besoin">Votre besoin</label>
+            <select id="f-besoin" name="besoin">
+              <option>Agents IA &amp; automatisation</option>
+              <option>DSI à temps partagé</option>
+              <option>Audit, cloud &amp; sécurité</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" placeholder="Votre contexte, vos objectifs, vos délais…" required></textarea></div>
+          <input class="hp" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="consent"><input type="checkbox" name="consentement" required> <span>J'accepte qu'AURECA utilise ces informations pour me recontacter, conformément à la <a href="/privacy.html">politique de confidentialité</a>.</span></label>
+          <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
+
   <footer>
-    <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
-      <div>© <span id="year2"></span> AURECA</div>
-      <div class="muted tiny">Advisory — Modern Systems, Networks, Cloud & Automation · <a href="/privacy.html">Politique de confidentialité</a></div>
+    <div class="container">
+      <div class="foot">
+        <div>© <span id="year"></span> AURECA · Conseil en systèmes et logiciels informatiques</div>
+        <div><a href="/privacy.html">Politique de confidentialité</a> · <a href="#mentions" id="mentions-link">Mentions légales</a></div>
+      </div>
+      <details id="mentions" style="margin-top:20px">
+        <summary>Mentions légales</summary>
+        <p>Éditeur : AURECA, Thomas Midrier-Jayet, entrepreneur individuel (micro-entreprise). SIRET 991 155 938 00012.<br>
+        Siège : 79 Bis rue Victor Hugo, 76320 Caudebec-lès-Elbeuf. Email : <a href="mailto:contact@aureca.fr">contact@aureca.fr</a>. Tél. : <a href="tel:+33743668266">+33 7 43 66 82 66</a>.<br>
+        Directeur de la publication : Thomas Midrier-Jayet. Hébergeur : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA).</p>
+      </details>
     </div>
   </footer>
-  <script>const y=new Date().getFullYear();document.getElementById('year').textContent=y;document.getElementById('year2').textContent=y;</script>
+
+  <script>
+  (function(){
+    /* URL du webhook Make qui enregistre la demande dans Airtable.
+       Laisser vide : le formulaire ouvre alors la messagerie du visiteur (comportement actuel). */
+    var FORM_ENDPOINT = "";
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menu mobile
+    var btn = document.getElementById('menu-btn'), links = document.getElementById('nav-links');
+    btn.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+    links.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ links.classList.remove('open'); btn.setAttribute('aria-expanded', false); } });
+
+    // Mentions légales : ouvrir le bloc
+    document.getElementById('mentions-link').addEventListener('click', function(){ document.getElementById('mentions').open = true; });
+
+    // Les boutons d'offre pré-remplissent le besoin
+    document.querySelectorAll('[data-besoin]').forEach(function(a){
+      a.addEventListener('click', function(){ document.getElementById('f-besoin').value = a.getAttribute('data-besoin'); });
+    });
+
+    // Ouvrir l'assistant Chatbase
+    document.getElementById('open-assistant').addEventListener('click', function(){
+      if(window.chatbase){ window.chatbase.open(); } else { location.hash = '#contact'; }
+    });
+
+    // Formulaire
+    var form = document.getElementById('contact-form'), status = document.getElementById('form-status');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      var d = Object.fromEntries(new FormData(form).entries());
+      if(d.site_web){ return; } // robot
+      delete d.site_web;
+      d.source = 'Site / Formulaire';
+      d.page = location.href;
+      d.date = new Date().toISOString();
+
+      if(!FORM_ENDPOINT){
+        var body = 'Nom : ' + d.nom + '\nEntreprise : ' + d.entreprise + '\nEmail : ' + d.email + '\nTéléphone : ' + (d.telephone || '') + '\nBesoin : ' + d.besoin + '\n\n' + d.message;
+        location.href = 'mailto:contact@aureca.fr?subject=' + encodeURIComponent('Demande site : ' + d.besoin) + '&body=' + encodeURIComponent(body);
+        return;
+      }
+      var submit = form.querySelector('button[type=submit]');
+      submit.disabled = true; status.textContent = 'Envoi en cours…'; status.style.color = '';
+      fetch(FORM_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(d)})
+        .then(function(r){ if(!r.ok) throw new Error(r.status); form.reset(); status.style.color = 'var(--brand)'; status.textContent = 'Merci ! Votre demande est bien reçue, je vous réponds sous 24 h ouvrées.'; })
+        .catch(function(){ status.style.color = '#ff8a8a'; status.textContent = 'L\'envoi a échoué. Écrivez-moi directement à contact@aureca.fr.'; })
+        .finally(function(){ submit.disabled = false; });
+    });
+  })();
+  </script>
 
   <!-- Chatbase : widget flottant en bas à droite -->
   <script>
@@ -262,7 +439,6 @@
         }
       });
     }
-
     const onLoad = function(){
       const script = document.createElement("script");
       script.src = "https://www.chatbase.co/embed.min.js";
@@ -270,14 +446,8 @@
       script.domain = "www.chatbase.co";
       document.body.appendChild(script);
     };
-
-    if(document.readyState === "complete"){
-      onLoad();
-    } else {
-      window.addEventListener("load", onLoad);
-    }
+    if(document.readyState === "complete"){ onLoad(); } else { window.addEventListener("load", onLoad); }
   })();
   </script>
-
 </body>
 </html>
