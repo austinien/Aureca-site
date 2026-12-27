@@ -14,28 +14,28 @@
   <meta property="og:title" content="AURECA — DSI à temps partagé, agents IA &amp; automatisation">
   <meta property="og:description" content="Moderniser, sécuriser et automatiser votre SI, sans embaucher un DSI à plein temps.">
   <meta property="og:url" content="https://www.aureca.fr/">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#14181c">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"AURECA","url":"https://www.aureca.fr/","description":"DSI à temps partagé, agents IA, automatisation, audit, cloud et cybersécurité pour PME.","email":"contact@aureca.fr","telephone":"+33 7 43 66 82 66","logo":"https://www.aureca.fr/logo.png","address":{"@type":"PostalAddress","streetAddress":"79 Bis rue Victor Hugo","postalCode":"76320","addressLocality":"Caudebec-lès-Elbeuf","addressCountry":"FR"},"areaServed":"FR"}
   </script>
   <style>
     :root{
-      --bg:#0b1020; --bg-2:#0e1430; --fg:#eef2f8; --muted:#a3afc2; --brand:#36D1A8; --brand-2:#6EE7D3;
+      --bg:#14181c; --bg-2:#171c21; --fg:#eef1f3; --muted:#a4adb5; --brand:#4fb9c7; --brand-2:#8fc9d1; --petrol:#1b5f6b; --petrol-2:#22717f;
       --card:rgba(255,255,255,.035); --card-2:rgba(255,255,255,.06); --line:rgba(255,255,255,.09);
       --shadow:0 24px 60px rgba(0,0,0,.35); --radius:18px;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth;scroll-padding-top:80px}
     body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Inter,"Helvetica Neue",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-    body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 500px at 85% -5%,rgba(54,209,168,.14),transparent 60%),radial-gradient(800px 500px at -10% 30%,rgba(60,80,200,.16),transparent 60%),linear-gradient(180deg,var(--bg),var(--bg-2))}
+    body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--bg),var(--bg-2))}
     a{color:var(--brand);text-decoration:none}
     a:hover{text-decoration:underline}
     img,svg{max-width:100%}
     .container{max-width:1160px;margin:0 auto;padding:0 24px}
-    .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:100;background:var(--brand);color:#04251c;padding:8px 12px;border-radius:8px}
+    .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:100;background:var(--petrol);color:#fff;padding:8px 12px;border-radius:8px}
 
     /* Header */
-    header{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.78);backdrop-filter:saturate(1.2) blur(12px);border-bottom:1px solid var(--line)}
+    header{position:sticky;top:0;z-index:50;background:rgba(20,24,28,.85);backdrop-filter:saturate(1.2) blur(12px);border-bottom:1px solid var(--line)}
     .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
     .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;color:var(--fg)}
     .logo:hover{text-decoration:none}
@@ -48,18 +48,18 @@
     /* Buttons */
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-weight:600;font-size:.98rem;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s,background .15s}
     .btn:hover{text-decoration:none;transform:translateY(-1px);background:var(--card-2)}
-    .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#04251c;border:none}
-    .btn-primary:hover{background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 10px 30px rgba(54,209,168,.3)}
-    .nav-links .btn-primary{color:#04251c;padding:9px 16px}
+    .btn-primary{background:var(--petrol);color:#fff;border:1px solid rgba(143,201,209,.25)}
+    .btn-primary:hover{background:var(--petrol-2);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+    .nav-links .btn-primary{color:#fff;padding:9px 16px}
 
     /* Typo */
     h1,h2,h3{line-height:1.2;letter-spacing:-.01em}
     h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:18px 0 18px}
     h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:0 0 12px}
     h3{font-size:1.15rem;margin:0 0 8px}
-    .grad{background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .grad{color:inherit}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--muted);background:var(--card)}
-    .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(54,209,168,.18)}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(79,185,199,.18)}
     .lead{font-size:1.18rem;color:var(--muted);max-width:60ch;margin:0}
     .muted{color:var(--muted)}
     .kicker{color:var(--brand);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:10px}
@@ -73,26 +73,27 @@
     .proof strong{display:block;font-size:1.8rem;line-height:1.1}
     .proof span{color:var(--muted);font-size:.9rem}
 
-    .hero-panel{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+    .hero-panel{position:relative;overflow:hidden;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
     .hero-panel h3{display:flex;align-items:center;gap:10px}
     .flow{display:grid;gap:10px;margin-top:16px}
     .flow div{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);font-size:.95rem}
-    .flow b{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(54,209,168,.15);color:var(--brand);font-size:.85rem}
-    .tag{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(54,209,168,.14);color:var(--brand);font-size:.78rem;font-weight:700}
+    .flow b{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(79,185,199,.15);color:var(--brand);font-size:.85rem}
+    .hexnet{position:absolute;top:-4px;right:-8px;width:130px;opacity:.6;pointer-events:none}
+    .tag{display:inline-block;padding:3px 10px;border-radius:999px;background:rgba(79,185,199,.14);color:var(--brand);font-size:.78rem;font-weight:700}
 
     .grid{display:grid;gap:20px}
     .g3{grid-template-columns:repeat(3,1fr)}
     .g2{grid-template-columns:repeat(2,1fr)}
     .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:border-color .2s,transform .2s}
-    .card:hover{border-color:rgba(54,209,168,.35)}
+    .card:hover{border-color:rgba(79,185,199,.35)}
     .card p{margin:0;color:var(--muted)}
-    .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(54,209,168,.12);margin-bottom:16px;font-size:1.3rem}
+    .icon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(79,185,199,.12);margin-bottom:16px;font-size:1.3rem}
     .offer{display:flex;flex-direction:column}
     .offer ul{margin:14px 0 20px;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
     .offer li{padding:5px 0 5px 22px;position:relative}
     .offer li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
     .offer .btn{margin-top:auto;align-self:flex-start}
-    .featured{background:linear-gradient(180deg,rgba(54,209,168,.10),rgba(54,209,168,.02));border-color:rgba(54,209,168,.35)}
+    .featured{background:rgba(27,95,107,.22);border-color:rgba(79,185,199,.35)}
 
     .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
     .chip{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:.95rem}
@@ -105,9 +106,9 @@
     .step p{margin:0;color:var(--muted);font-size:.95rem}
 
     .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
-    .portrait{aspect-ratio:4/5;border-radius:22px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(54,209,168,.18),rgba(60,80,200,.18));display:grid;place-items:center;font-size:5rem;font-weight:900;color:rgba(255,255,255,.25)}
+    .portrait{aspect-ratio:4/5;border-radius:22px;border:1px solid var(--line);background:var(--petrol);display:grid;place-items:center;font-size:5rem;font-weight:900;color:rgba(255,255,255,.25)}
 
-    .cta-band{border-radius:24px;padding:44px;background:linear-gradient(135deg,rgba(54,209,168,.18),rgba(60,80,200,.18));border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+    .cta-band{border-radius:24px;padding:44px;background:var(--petrol);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
     .cta-band h2{margin:0}
 
     .contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
@@ -134,7 +135,7 @@
       .g2{grid-template-columns:1fr}
       .steps{grid-template-columns:1fr 1fr}
       .menu-btn{display:inline-flex}
-      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;background:rgba(11,16,32,.97);border-bottom:1px solid var(--line)}
+      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 24px 20px;background:rgba(20,24,28,.98);border-bottom:1px solid var(--line)}
       .nav-links.open{display:flex}
       .nav-links a{padding:12px 0}
       .nav-links .btn-primary{margin-top:8px}
@@ -185,6 +186,7 @@
           </div>
         </div>
         <aside class="hero-panel" aria-label="Exemple d'automatisation">
+          <svg class="hexnet" viewBox="0 0 240 150" aria-hidden="true" focusable="false"><g fill="none" stroke="#8fc9d1" stroke-width="3"><path d="M40 52H200M120 52V196M120 120H236M120 170H170"/><path d="M200 2V30"/><polygon points="40,40 50,46 50,58 40,64 30,58 30,46" fill="#14181c"/><polygon points="200,40 210,46 210,58 200,64 190,58 190,46" fill="#14181c"/><polygon points="170,158 180,164 180,176 170,182 160,176 160,164" fill="#14181c"/></g><polygon points="120,96 140,108 140,132 120,144 100,132 100,108" fill="#fff"/><polygon points="190,110 200,116 200,128 190,134 180,128 180,116" fill="#fff"/></svg>
           <span class="tag">Exemple concret</span>
           <h3 style="margin-top:12px">Un nouvel arrivant, zéro ressaisie</h3>
           <div class="flow">
